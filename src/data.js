@@ -2,22 +2,37 @@
 //  EDIT THIS FILE to update your blog. No coding knowledge needed:
 //  just change the text between the quotes and the numbers.
 //
-//  Photos: put your pictures in the "public/images" folder, then write
-//  the file name below, e.g. "images/week1-office.jpg".
-//  If a photo is missing, a placeholder box is shown instead.
+//  PHOTOS: every photo on the site is listed in this file, so you can
+//  change any of them by hand:
+//    - Top photo of the page:  "heroPhoto" below.
+//    - Photos of a week:       the "photos" list inside that week.
+//  Photo files live in "public/images". Write their path WITHOUT "public/",
+//  e.g. the file public/images/week-10/01.jpg is written "images/week-10/01.jpg".
+//
+//  To change a photo, do ONE of these:
+//    a) Replace the file: delete public/images/week-01/03.jpg and put your
+//       new picture there with the same name. Nothing else to edit.
+//    b) Point to a different file: change the path in the list below.
+//       Any file name and type works (.jpg, .jpeg, .png, .webp), e.g.
+//       "images/week-01/team-photo.png". File names are case-sensitive.
+//  To remove a photo, delete its "..." from the list (and the comma after it).
+//  To reorder photos, move the "..." entries around in the list.
+//
+//  The journal previews the first 4 photos of a week; a button shows the rest.
+//  If a photo is missing, a placeholder box shows the path it expected.
 // ============================================================
 
 export const BLOG = {
-  name: "Your Name",
+  name: "Ralph Adrian B. Marabillo",
   course: "BS Information Technology",
   school: "Your School / University",
-  company: "Company Name",
+  company: "SAFADECO",
   department: "IT Department",
-  supervisor: "Supervisor Name",
+  supervisor: "Sonny Ermino",
   startDate: "2026-08-24",
   requiredHours: 488,
 
-  heroPhoto: "images/week5-3.jpg",
+  heroPhoto: "images/week-05/03.jpg",
 
   intro:
     "Welcome to my OJT journal! This blog documents my 488-hour On-the-Job Training: " +
@@ -41,8 +56,8 @@ export const BLOG = {
       ],
       learned: "Every task matters, even the small ones. Helping out is the fastest way to become part of the team.",
       photos: [
-        "images/week1-1.jpg", "images/week1-2.jpg", "images/week1-3.jpg", "images/week1-4.jpg",
-        "images/week1-5.jpg", "images/week1-6.jpg", "images/week1-7.jpg", "images/week1-8.jpg",
+        "images/week-01/01.jpg", "images/week-01/02.jpg", "images/week-01/03.jpg", "images/week-01/04.jpg",
+        "images/week-01/05.jpg", "images/week-01/06.jpg", "images/week-01/07.jpg", "images/week-01/08.jpg",
       ],
     },
     {
@@ -57,7 +72,7 @@ export const BLOG = {
           "with the files and systems they use every day.",
       ],
       learned: "Always test a computer after setting it up. A loose cable can cause a lot of problems later.",
-      photos: ["images/week2-1.jpg", "images/week2-2.jpg", "images/week2-3.jpg", "images/week2-4.jpg"],
+      photos: ["images/week-02/01.jpg", "images/week-02/02.jpg", "images/week-02/03.jpg", "images/week-02/04.jpg"],
     },
     {
       week: 3,
@@ -71,7 +86,7 @@ export const BLOG = {
           "files are just as important.",
       ],
       learned: "Attention to detail is important. One wrong entry can affect the whole record.",
-      photos: ["images/week3-1.jpg", "images/week3-2.jpg", "images/week3-3.jpg"],
+      photos: ["images/week-03/01.jpg", "images/week-03/02.jpg", "images/week-03/03.jpg"],
     },
     {
       week: 4,
@@ -86,9 +101,9 @@ export const BLOG = {
       ],
       learned: "Keeping an inventory makes it easy to know what equipment is available and what needs repair.",
       photos: [
-        "images/week4-1.jpg", "images/week4-2.jpg", "images/week4-3.jpg", "images/week4-4.jpg",
-        "images/week4-5.jpg", "images/week4-6.jpg", "images/week4-7.jpg", "images/week4-8.jpg",
-        "images/week4-9.jpg", "images/week4-10.jpg", "images/week4-11.jpg", "images/week4-12.jpg",
+        "images/week-04/01.jpg", "images/week-04/02.jpg", "images/week-04/03.jpg", "images/week-04/04.jpg",
+        "images/week-04/05.jpg", "images/week-04/06.jpg", "images/week-04/07.jpg", "images/week-04/08.jpg",
+        "images/week-04/09.jpg", "images/week-04/10.jpg", "images/week-04/11.jpg", "images/week-04/12.jpg",
       ],
     },
     {
@@ -103,10 +118,10 @@ export const BLOG = {
       ],
       learned: "Be patient and careful when opening a device. Keep the screws organized so it goes back together correctly.",
       photos: [
-        "images/week5-1.jpg", "images/week5-2.jpg", "images/week5-3.jpg", "images/week5-4.jpg",
-        "images/week5-5.jpg", "images/week5-6.jpg", "images/week5-7.jpg", "images/week5-8.jpg",
-        "images/week5-9.jpg", "images/week5-10.jpg", "images/week5-11.jpg", "images/week5-12.jpg",
-        "images/week5-13.jpg",
+        "images/week-05/01.jpg", "images/week-05/02.jpg", "images/week-05/03.jpg", "images/week-05/04.jpg",
+        "images/week-05/05.jpg", "images/week-05/06.jpg", "images/week-05/07.jpg", "images/week-05/08.jpg",
+        "images/week-05/09.jpg", "images/week-05/10.jpg", "images/week-05/11.jpg", "images/week-05/12.jpg",
+        "images/week-05/13.jpg",
       ],
     },
     {
@@ -119,7 +134,7 @@ export const BLOG = {
           "making sure every document was in the right group.",
       ],
       learned: "Organization saves time. A well-sorted file is easy to find when someone needs it.",
-      photos: ["images/week6-1.jpg"],
+      photos: ["images/week-06/01.jpg"],
     },
     {
       week: 7,
@@ -133,8 +148,8 @@ export const BLOG = {
       ],
       learned: "Regular cleaning keeps computers running cooler and lasting longer.",
       photos: [
-        "images/week7-1.jpg", "images/week7-2.jpg", "images/week7-3.jpg", "images/week7-4.jpg",
-        "images/week7-5.jpg", "images/week7-6.jpg", "images/week7-7.jpg", "images/week7-8.jpg",
+        "images/week-07/01.jpg", "images/week-07/02.jpg", "images/week-07/03.jpg", "images/week-07/04.jpg",
+        "images/week-07/05.jpg", "images/week-07/06.jpg", "images/week-07/07.jpg", "images/week-07/08.jpg",
       ],
     },
     {
@@ -147,7 +162,7 @@ export const BLOG = {
           "I held the ladder steady while my co-worker worked overhead.",
       ],
       learned: "Safety first. Someone should always hold the ladder when working up high.",
-      photos: ["images/week8-1.jpg", "images/week8-2.jpg", "images/week8-3.jpg"],
+      photos: ["images/week-08/01.jpg", "images/week-08/02.jpg", "images/week-08/03.jpg"],
     },
     {
       week: 9,
@@ -159,7 +174,7 @@ export const BLOG = {
           "cleaning the dust out of the equipment with an air blower, and fixing the connections under the desk.",
       ],
       learned: "Preventive maintenance stops small problems before they become big ones.",
-      photos: ["images/week9-1.jpg", "images/week9-2.jpg", "images/week9-3.jpg", "images/week9-4.jpg"],
+      photos: ["images/week-09/01.jpg", "images/week-09/02.jpg", "images/week-09/03.jpg", "images/week-09/04.jpg"],
     },
   ],
 };

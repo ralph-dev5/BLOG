@@ -85,7 +85,7 @@ function marquee() {
 
 // ---------- Photo grids lean with the speed of your scroll ----------
 function scrollSkew() {
-  const targets = gsap.utils.toArray(".entry-photos, .week-photos, .marquee");
+  const targets = gsap.utils.toArray(".entry-photos, .marquee");
   if (!targets.length) return;
   const skewTo = gsap.quickTo(targets, "skewY", { duration: 0.5, ease: "power3" });
   ScrollTrigger.create({
@@ -323,13 +323,14 @@ function photoTilt() {
   });
 }
 
-// ---------- Gallery week filter: photos scatter in ----------
-export function animateFilter(groups) {
+// ---------- "See all photos" in a journal entry: photos scatter in ----------
+export function revealPhotos(thumbs) {
   if (reduceMotion) return;
-  const thumbs = groups.flatMap((g) => [...g.querySelectorAll(".thumb")]);
+  ScrollTrigger.refresh();
+  if (!thumbs.length) return;
+  gsap.killTweensOf(thumbs);
   thumbs.forEach((t) => (t.dataset.revealed = "1"));
 
-  gsap.fromTo(groups, { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out", stagger: 0.08 });
   gsap.fromTo(
     thumbs,
     { clipPath: "inset(0% 0% 0% 0%)", scale: 0.6, opacity: 0, rotation: () => gsap.utils.random(-10, 10) },
@@ -343,7 +344,6 @@ export function animateFilter(groups) {
       clearProps: "clipPath,opacity,scale,rotation",
     }
   );
-  ScrollTrigger.refresh();
 }
 
 // ---------- Lightbox: photo flies out of its thumbnail and back ----------
