@@ -32,7 +32,7 @@ export const BLOG = {
   startDate: "2026-08-24",
   requiredHours: 488,
 
-  heroPhoto: "images/week-05/03.jpg",
+  heroPhoto: "images/week-05/07.jpg",
 
   intro:
     "Welcome to my OJT journal! This blog documents my 488-hour On-the-Job Training: " +
