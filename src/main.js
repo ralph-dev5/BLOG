@@ -49,7 +49,7 @@ const startDate = new Date(BLOG.startDate + "T00:00").toLocaleDateString("en-US"
 const required = BLOG.requiredHours;
 const done = BLOG.entries.reduce((sum, e) => sum + (Number(e.hours) || 0), 0);
 $("progress-text").textContent =
-  `${done} of ${required} hours completed, ${Math.max(0, required - done)} to go`;
+  `${done} of ${required} hours completed` + (done < required ? `, ${required - done} to go` : "");
 $("bar-fill").style.width = Math.min(100, (done / required) * 100) + "%";
 
 // ---------- Weekly journal ----------

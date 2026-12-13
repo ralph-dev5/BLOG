@@ -176,5 +176,51 @@ export const BLOG = {
       learned: "Preventive maintenance stops small problems before they become big ones.",
       photos: ["images/week-09/01.jpg", "images/week-09/02.jpg", "images/week-09/03.jpg", "images/week-09/04.jpg"],
     },
+    {
+      week: 10,
+      date: "October 26 – October 30, 2026",
+      hours: 40,
+      title: "PC Repair & On-site Support",
+      text: [
+        "This week I opened up desktop computers to check the parts inside, and worked on a " +
+          "computer using the command line.",
+        "I also helped with a monitor at the store counter together with a co-trainee, " +
+          "and worked on a computer in one of the offices.",
+      ],
+      learned: "IT support means going to where the problem is and working with the people who use the equipment.",
+      photos: [
+        "images/week-10/01.jpg", "images/week-10/02.jpg", "images/week-10/03.jpg", "images/week-10/04.jpg",
+        "images/week-10/05.jpg",
+      ],
+    },
+    {
+      week: 11,
+      date: "November 2 – November 6, 2026",
+      hours: 40,
+      title: "CCTV Wiring & Cable Crimping",
+      text: [
+        "This week was about cameras and cables. I worked on the wiring of a ceiling CCTV camera, " +
+          "connected wires in a power supply box, and used a crimping tool on cables.",
+        "I also connected the cables of system units in the office.",
+      ],
+      learned: "Check every wire and connector carefully. One bad connection can stop the whole device from working.",
+      photos: ["images/week-11/01.jpg", "images/week-11/02.jpg", "images/week-11/03.jpg", "images/week-11/04.jpg"],
+    },
+    {
+      week: 12,
+      date: "November 9 – November 13, 2026",
+      hours: 48,
+      title: "Last Week: Final Tasks & Certificate of Completion",
+      text: [
+        "For my last week, I worked on a system unit and connected a monitor.",
+        "I also received my Certificate of Completion from SAFADECO together with my co-trainees. " +
+          "With this week, I completed all 488 hours of my OJT. Thank you to everyone who guided me!",
+      ],
+      learned: "Every week taught me something new. Patience, teamwork, and a willingness to learn helped me finish.",
+      photos: [
+        "images/week-12/01.jpg", "images/week-12/02.jpg", "images/week-12/03.jpg", "images/week-12/04.jpg",
+        "images/week-12/05.jpg",
+      ],
+    },
   ],
 };
