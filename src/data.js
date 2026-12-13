@@ -25,14 +25,14 @@
 export const BLOG = {
   name: "Ralph Adrian B. Marabillo",
   course: "BS Information Technology",
-  school: "Your School / University",
+  school: "The Lewis College",
   company: "SAFADECO",
   department: "IT Department",
   supervisor: "Sonny Ermino",
   startDate: "2026-08-24",
   requiredHours: 488,
 
-  heroPhoto: "images/week-07/07.jpg",
+  heroPhoto: "images/week-07/08.jpg",
 
   intro:
     "Welcome to my OJT journal! This blog documents my 488-hour On-the-Job Training: " +
