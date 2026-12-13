@@ -56,8 +56,8 @@ export const BLOG = {
       ],
       learned: "Every task matters, even the small ones. Helping out is the fastest way to become part of the team.",
       photos: [
-        "images/week-01/01.jpg", "images/week-01/02.jpg", "images/week-01/03.jpg", "images/week-01/04.jpg",
-        "images/week-01/05.jpg", "images/week-01/06.jpg", "images/week-01/07.jpg", "images/week-01/08.jpg",
+        "images/week-01/01.jpg", "images/week-01/02.jpg", "images/week-01/04.jpg", "images/week-01/05.jpg",
+        "images/week-01/06.jpg", "images/week-01/07.jpg",
       ],
     },
     {
@@ -86,7 +86,7 @@ export const BLOG = {
           "files are just as important.",
       ],
       learned: "Attention to detail is important. One wrong entry can affect the whole record.",
-      photos: ["images/week-03/01.jpg", "images/week-03/02.jpg", "images/week-03/03.jpg"],
+      photos: ["images/week-03/01.jpg", "images/week-03/03.jpg"],
     },
     {
       week: 4,
@@ -102,8 +102,7 @@ export const BLOG = {
       learned: "Keeping an inventory makes it easy to know what equipment is available and what needs repair.",
       photos: [
         "images/week-04/01.jpg", "images/week-04/02.jpg", "images/week-04/03.jpg", "images/week-04/04.jpg",
-        "images/week-04/05.jpg", "images/week-04/06.jpg", "images/week-04/07.jpg", "images/week-04/08.jpg",
-        "images/week-04/09.jpg", "images/week-04/10.jpg", "images/week-04/11.jpg", "images/week-04/12.jpg",
+        "images/week-04/07.jpg", "images/week-04/08.jpg", "images/week-04/10.jpg", "images/week-04/11.jpg",
       ],
     },
     {
@@ -119,9 +118,8 @@ export const BLOG = {
       learned: "Be patient and careful when opening a device. Keep the screws organized so it goes back together correctly.",
       photos: [
         "images/week-05/01.jpg", "images/week-05/02.jpg", "images/week-05/03.jpg", "images/week-05/04.jpg",
-        "images/week-05/05.jpg", "images/week-05/06.jpg", "images/week-05/07.jpg", "images/week-05/08.jpg",
-        "images/week-05/09.jpg", "images/week-05/10.jpg", "images/week-05/11.jpg", "images/week-05/12.jpg",
-        "images/week-05/13.jpg",
+        "images/week-05/05.jpg", "images/week-05/07.jpg", "images/week-05/08.jpg", "images/week-05/09.jpg",
+        "images/week-05/10.jpg", "images/week-05/11.jpg", "images/week-05/12.jpg", "images/week-05/13.jpg",
       ],
     },
     {
@@ -148,8 +146,8 @@ export const BLOG = {
       ],
       learned: "Regular cleaning keeps computers running cooler and lasting longer.",
       photos: [
-        "images/week-07/01.jpg", "images/week-07/02.jpg", "images/week-07/03.jpg", "images/week-07/04.jpg",
-        "images/week-07/05.jpg", "images/week-07/06.jpg", "images/week-07/07.jpg", "images/week-07/08.jpg",
+        "images/week-07/01.jpg", "images/week-07/02.jpg", "images/week-07/04.jpg", "images/week-07/05.jpg",
+        "images/week-07/06.jpg", "images/week-07/07.jpg",
       ],
     },
     {
@@ -162,7 +160,7 @@ export const BLOG = {
           "I held the ladder steady while my co-worker worked overhead.",
       ],
       learned: "Safety first. Someone should always hold the ladder when working up high.",
-      photos: ["images/week-08/01.jpg", "images/week-08/02.jpg", "images/week-08/03.jpg"],
+      photos: ["images/week-08/01.jpg", "images/week-08/03.jpg"],
     },
     {
       week: 9,
@@ -188,10 +186,7 @@ export const BLOG = {
           "and worked on a computer in one of the offices.",
       ],
       learned: "IT support means going to where the problem is and working with the people who use the equipment.",
-      photos: [
-        "images/week-10/01.jpg", "images/week-10/02.jpg", "images/week-10/03.jpg", "images/week-10/04.jpg",
-        "images/week-10/05.jpg",
-      ],
+      photos: ["images/week-10/01.jpg", "images/week-10/02.jpg", "images/week-10/04.jpg", "images/week-10/05.jpg"],
     },
     {
       week: 11,
