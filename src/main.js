@@ -1,6 +1,7 @@
 // Builds the page from src/data.js. To change text or photos, edit that file.
 import "./style.css";
 import { BLOG } from "./data.js";
+import { initAnimations, slidePhoto } from "./animations.js";
 
 const PREVIEW_COUNT = 4; // photos shown per week before "See all" is clicked
 
@@ -69,11 +70,6 @@ BLOG.entries.forEach((entry) => {
   const body = el("div", "entry-body");
   body.append(el("h3", "", entry.title));
   [].concat(entry.text || []).forEach((t) => body.append(el("p", "", t)));
-  if (entry.learned) {
-    const learned = el("p");
-    learned.append(el("strong", "", "What I learned: "), entry.learned);
-    body.append(learned);
-  }
   if (entry.photos?.length) body.append(...photoGrid(entry));
 
   article.append(meta, body);
@@ -100,6 +96,12 @@ function photoGrid(entry) {
   grid.append(...thumbs);
   if (total <= PREVIEW_COUNT) return [grid];
 
+  // "extra" photos pop in one after another when they are shown
+  thumbs.slice(PREVIEW_COUNT).forEach((t, i) => {
+    t.classList.add("extra");
+    t.style.setProperty("--i", i);
+  });
+
   const more = el("button", "more");
   const setOpen = (open) => {
     thumbs.slice(PREVIEW_COUNT).forEach((t) => (t.hidden = !open));
@@ -119,16 +121,22 @@ function showPhoto(i) {
   $("lb-img").alt = allPhotos[current].caption;
   $("lb-caption").textContent = allPhotos[current].caption;
 }
-$("lb-prev").addEventListener("click", () => showPhoto(current - 1));
-$("lb-next").addEventListener("click", () => showPhoto(current + 1));
+function step(direction) {
+  showPhoto(current + direction);
+  slidePhoto($("lb-img"), direction);
+}
+$("lb-prev").addEventListener("click", () => step(-1));
+$("lb-next").addEventListener("click", () => step(1));
 $("lb-close").addEventListener("click", () => $("lightbox").close());
 $("lightbox").addEventListener("click", (ev) => {
   if (ev.target === $("lightbox")) $("lightbox").close();
 });
 $("lightbox").addEventListener("keydown", (ev) => {
-  if (ev.key === "ArrowLeft") showPhoto(current - 1);
-  if (ev.key === "ArrowRight") showPhoto(current + 1);
+  if (ev.key === "ArrowLeft") step(-1);
+  if (ev.key === "ArrowRight") step(1);
 });
 
 // The weeks are added after the page loads, so follow links like #week-5 here.
-if (location.hash.startsWith("#week-")) $(location.hash.slice(1))?.scrollIntoView();
+if (location.hash.startsWith("#week-")) $(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
+
+initAnimations();
