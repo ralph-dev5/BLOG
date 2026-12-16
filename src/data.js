@@ -39,7 +39,7 @@ export const BLOG = {
     "the tasks I worked on, the people I met, and the lessons I learned along the way.",
 
   // One entry per week. Add, remove, or edit as needed.
-  // "hours" is how many hours you rendered that week; the progress bar adds them up.
+  // "hours" is how many hours you rendered that week (not shown on the page).
   // The paragraphs below were drafted from your photos. Rewrite them in your own words!
   entries: [
     {

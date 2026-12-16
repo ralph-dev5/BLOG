@@ -6,7 +6,6 @@ const all = (selector) => [...document.querySelectorAll(selector)];
 export function initAnimations() {
   if (reduceMotion || !("IntersectionObserver" in window)) return;
   hero();
-  onFirstView(all(".progress"), hours);
   reveal();
   cable();
 }
@@ -32,21 +31,6 @@ function hero() {
     { duration: 1100, delay: 150, easing: ease, fill: "backwards" });
   photo.firstElementChild.animate([{ transform: "scale(1.25)" }, { transform: "none" }],
     { duration: 1500, delay: 150, easing: ease, fill: "backwards" });
-}
-
-// Hours count up while the bar fills.
-function hours(box) {
-  const duration = 1400;
-  const text = box.querySelector("p");
-  const finalText = text.textContent;
-  const total = parseInt(finalText, 10);
-  box.querySelector(".fill").animate([{ transform: "scaleX(0)" }, { transform: "none" }], { duration, easing: "ease-out" });
-  const start = performance.now();
-  requestAnimationFrame(function tick(now) {
-    const t = Math.min(1, Math.max(0, (now - start) / duration));
-    text.textContent = t < 1 ? finalText.replace(/^\d+/, Math.round(total * (1 - (1 - t) ** 2))) : finalText;
-    if (t < 1) requestAnimationFrame(tick);
-  });
 }
 
 // Details, week text and photos fade up as they scroll into view; photos follow one another.
