@@ -65,7 +65,7 @@ BLOG.entries.forEach((entry) => {
   article.id = "week-" + entry.week;
 
   const meta = el("div", "entry-meta");
-  meta.append(el("strong", "", "Week " + entry.week), el("span", "", entry.date), el("span", "", entry.hours + " hours"));
+  meta.append(el("strong", "", "Week " + entry.week));
 
   const body = el("div", "entry-body");
   body.append(el("h3", "", entry.title));
