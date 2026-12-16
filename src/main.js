@@ -50,10 +50,6 @@ const startDate = new Date(BLOG.startDate + "T00:00").toLocaleDateString("en-US"
 const allPhotos = []; // every photo in week order, for the viewer
 
 BLOG.entries.forEach((entry) => {
-  const link = el("a", "", "Week " + entry.week);
-  link.href = "#week-" + entry.week;
-  $("week-index").append(link);
-
   const article = el("article", "entry");
   article.id = "week-" + entry.week;
 

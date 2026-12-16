@@ -51,9 +51,6 @@ section { margin-block: 56px; }
 .details dd { margin: 0; }
 
 /* Journal */
-.week-index { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-bottom: 28px; }
-.week-index a { padding: 4px 0; color: var(--muted); }
-.week-index a:hover { color: var(--text); }
 .entry { display: grid; grid-template-columns: 170px 1fr; gap: 56px; padding-block: 32px; border-top: 1px solid var(--line); }
 .entry-meta { display: flex; flex-direction: column; color: var(--muted); font-size: .9rem; }
 .entry-meta strong { color: var(--text); font-size: 1rem; font-weight: 600; }
